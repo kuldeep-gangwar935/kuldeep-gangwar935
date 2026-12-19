@@ -27,13 +27,13 @@
 
 > **"I don't just deploy to the cloud. I design platforms that are secure, governed, cost-aware and self-healing from day one."**
 
-I'm **Kuldeep**, a **DevSecOps & Cloud Engineer** with **3 years** of hands-on experience building Azure landing zones, automating infrastructure with Terraform, and wiring security into every stage of the delivery pipeline.
+I'm **Kuldeep**, a **DevOps & Cloud Engineer** with **3 years** of hands-on experience building Azure landing zones, automating infrastructure with Terraform, and wiring security into every stage of the delivery pipeline.
 
 I think like an architect and execute like an engineer: I ask *"what is the business problem?"* before I ask *"which tool?"*.
 
 ```yaml
 name:        Kuldeep Gangwar
-role:        DevSecOps Engineer  →  Cloud / DevSecOps Architect (in progress)
+role:        DevOps Engineer  →  Cloud / DevSecOps Architect (in progress)
 experience:  3 years
 cloud:       Microsoft Azure (primary)
 superpower:  Turning messy, manual infrastructure into secure, automated, auditable code
