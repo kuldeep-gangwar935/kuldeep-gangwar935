@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Kuldeep%20Gangwar&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DevSecOps%20Engineer%20%7C%20Azure%20Cloud%20%7C%20Infrastructure%20as%20Code%20%7C%20Agentic%20AI&descAlignY=60&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Kuldeep%20Gangwar&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DevOps%20Engineer%20%7C%20Azure%20Cloud%20%7C%20Infrastructure%20as%20Code%20%7C%20Agentic%20AI&descAlignY=60&descSize=18" width="100%" alt="header"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00D4FF&center=true&vCenter=true&width=820&lines=I+build+secure%2C+automated+cloud+platforms.;Terraform+%E2%80%A2+Azure+%E2%80%A2+Kubernetes+%E2%80%A2+CI%2FCD;Security+is+shifted+left.+Not+bolted+on.;Now+teaching+infrastructure+to+think%3A+Agentic+AI+%F0%9F%A4%96" alt="Typing SVG" />
